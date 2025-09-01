@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Ticket Booking Form</title>
+	</head>
+<body action="" method="post">
+
+	<h1 style="text-align:center;background-color:black;color:white"> Ticket Booking Form </h1>
+
+	<form>
+	
+		<lable> <strong>Full Name</strong> </lable>
+		<input type="text" id="name" name="box1" placeholder="Enter your name" required> <br> <br>
+
+		<lable> <strong>E-male</strong> </lable>
+		<input type="email" id="email" name="box2" required> <br> <br> 
+	
+		<lable> <strong>Phone Number</strong> </lable>
+		<input type="tel" id="phonenumber" name="box3" required> <br> <br>
+
+		<lable> <strong>Offer-Code</strong> </lable>
+		<input type="text" id="offercode" name="box4"> <br> <br>
+
+		<lable> <strong>Set-Password</strong> </lable>
+		<input type="password" id="password" name="box4" minlength="5" maxlength="8" required> <br> <br>
+
+		<lable> <strong>Ticket-ID</strong> </lable>
+		<input type="text" id="ticketid" name="box4" value="23KSRTC-2452" readonly> <br> <br>
+
+		<lable> <strong>Destination</strong> </lable><br>
+		<lable> from </lable>
+		<input type="text" id="from" name="box5" required>
+		<lable> to </lable>
+		<input type="text" id="to" name="box6" required> <br> <br>
+
+		<lable> <strong>Pick up point</strong> </labe>
+		<input type="text" id="pick" name="box8" required> <br> <br>
+
+		<lable> <strong>Journey-Date</strong> </lable>
+		<input type="date" id="date" name="box7" required><br> <br>
+
+		<lable> <strong>Food</strong> </lable> <br>
+		<input type="radio" id="food1" name="f1"> Dosa
+		<input type="radio" id="food2" name="f1"> Idley <br> <br>
+
+		<lable> <strong>Journey Type</strong> </lable><br>
+		<input type="radio" id="journey1" name="j1"> One Way
+		<input type="radio" id="journey2" name="j1"> Two Way<br> <br>
+	
+		<lable> <strong>Bus Type</strong> </lable>
+		<select>
+			<option> Select the bus </option>
+			<option>AC + Sleeper </option>
+			<option> AC Only </option>
+			<option> KSRTC </option>
+		</select><br> <br>
+
+		<lable> <strong>Number of Tickets</strong> </lable>
+		<input type="number" id="num" name="box9" required min="1" max="10"><br> <br>
+
+		</lable> <strong>Address</strong>
+		<textarea type="text" id="address" name="box14"></textarea><br> <br>	
+
+		<lable> <strong>Time</strong>
+		<input type="time" id="time" name="box10" required><br> <br>
+
+	<input type="submit" value="Enter to conform" style="margin-right: 	20px;">
+	<input type="reset" value="Reset">
+		
+
+	</form>
+
+
+
+</body>
+</html>
